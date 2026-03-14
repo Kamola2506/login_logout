@@ -1,4 +1,4 @@
 .env
 .idea
 venv
-dq.sqlite3
+db.sqlite3
