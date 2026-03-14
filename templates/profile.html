@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1> Salom {{ user.username }]</h1>
+<p>Email: {{ user.email }}</p>
+<p>Is Active: {{ user.isactive }}</p>
+<p>Ism: {{ user.first_name }}</p>
+<p>Familya: {{ user.last_name }}</p>
+<form method="post" action="{% url 'logout' %}">
+    {% csrf_token %}
+    <button type="submit"> Tizimni tark etish </button>
+</form>
+<a href="{% url 'home'%}"> Orqaga qaytish </a><br>
+</body>
+</html>
